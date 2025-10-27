@@ -1,0 +1,109 @@
+# Development and build files
+/.git
+/.gitattributes
+/.gitignore
+/.github
+/.zencoder
+/node_modules
+/vendor
+/build
+/dist
+/coverage
+
+# Documentation (development only)
+/ADMIN-SETTINGS-UPDATE.md
+/CHECKER-IMPLEMENTATION.md
+/COMPAT-IMPLEMENTATION-SUMMARY.md
+/COMPAT-LAYER-GUIDE.md
+/COMPAT-QUICKSTART.md
+/COMPATIBILITY-LAYER-COMPLETE.md
+/IMPLEMENTATION-COMPLETE.md
+/IMPLEMENTATION-SUMMARY.md
+/NOTICES-IMPLEMENTATION.md
+/NOTICES-SUMMARY.md
+/NOTICES-VISUAL-GUIDE.md
+/QUICKSTART-ADMIN.md
+/QUICKSTART-CHECKER.md
+/QUICKSTART-NOTICES.md
+/SETTINGS-DEFAULTS-VALIDATION.md
+/SETTINGS-GUIDE.md
+/TECHNICAL-SPEC.md
+/TEST-SUITE-SUMMARY.md
+/TESTING-QUICKSTART.md
+/TESTS-IMPLEMENTATION-COMPLETE.md
+
+# Tests
+/tests
+/phpunit.xml.dist
+/.phpunit.result.cache
+
+# Build configuration
+/composer.json
+/composer.lock
+/package.json
+/package-lock.json
+/webpack.config.js
+/gulpfile.js
+/Gruntfile.js
+/.babelrc
+/.eslintrc
+/.eslintignore
+/phpcs.xml
+/.phpcs.xml.dist
+/.editorconfig
+
+# CI/CD
+/.travis.yml
+/.gitlab-ci.yml
+/circle.yml
+/appveyor.yml
+/bitbucket-pipelines.yml
+
+# IDE files
+/.vscode
+/.idea
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+error_log
+debug.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+._*
+
+# OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Backup files
+*.bak
+*.backup
+*-backup.*
+*.old
+
+# WP-CLI
+/bin/install-wp-tests.sh
+
+# Misc
+/screenshots
+/mockups
+/design
+/.editorconfig

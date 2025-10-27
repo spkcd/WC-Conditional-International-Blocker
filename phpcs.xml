@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<ruleset name="WC Conditional International Blocker">
+    <description>PHPCS ruleset for WC Conditional International Blocker plugin</description>
+
+    <!-- Files to check -->
+    <file>.</file>
+
+    <!-- Exclude paths -->
+    <exclude-pattern>*/vendor/*</exclude-pattern>
+    <exclude-pattern>*/node_modules/*</exclude-pattern>
+    <exclude-pattern>*/tests/*</exclude-pattern>
+    <exclude-pattern>*/languages/*</exclude-pattern>
+
+    <!-- Show progress -->
+    <arg value="ps"/>
+    
+    <!-- Show sniff codes -->
+    <arg name="extensions" value="php"/>
+    
+    <!-- Use colors in output -->
+    <arg name="colors"/>
+    
+    <!-- Parallel processing -->
+    <arg name="parallel" value="8"/>
+
+    <!-- WordPress Coding Standards -->
+    <rule ref="WordPress">
+        <!-- Allow short array syntax -->
+        <exclude name="Generic.Arrays.DisallowShortArraySyntax"/>
+        
+        <!-- Allow short ternary operators -->
+        <exclude name="WordPress.PHP.DisallowShortTernary"/>
+        
+        <!-- Relax file naming conventions -->
+        <exclude name="WordPress.Files.FileName"/>
+    </rule>
+
+    <!-- WordPress Extra Standards -->
+    <rule ref="WordPress-Extra">
+        <exclude name="WordPress.Files.FileName.InvalidClassFileName"/>
+        <exclude name="WordPress.Files.FileName.NotHyphenatedLowercase"/>
+    </rule>
+
+    <!-- WordPress Docs Standards -->
+    <rule ref="WordPress-Docs"/>
+
+    <!-- WooCommerce Standards (if available) -->
+    <rule ref="WooCommerce-Core">
+        <exclude name="WooCommerce.Commenting.CommentHooks.MissingHookComment"/>
+    </rule>
+
+    <!-- Check for PHP cross-version compatibility -->
+    <config name="testVersion" value="7.4-"/>
+    <rule ref="PHPCompatibilityWP"/>
+
+    <!-- Text domain check -->
+    <rule ref="WordPress.WP.I18n">
+        <properties>
+            <property name="text_domain" type="array">
+                <element value="wc-conditional-intl-blocker"/>
+            </property>
+        </properties>
+    </rule>
+
+    <!-- Namespace check -->
+    <rule ref="PSR1.Classes.ClassDeclaration"/>
+
+    <!-- Minimum PHP version -->
+    <config name="minimum_supported_wp_version" value="5.8"/>
+
+    <!-- Allow for plugin specific exceptions -->
+    <rule ref="WordPress.Security.EscapeOutput">
+        <properties>
+            <property name="customAutoEscapedFunctions" type="array">
+                <element value="wc_cib_sanitize_text"/>
+                <element value="wc_cib_esc_notice"/>
+            </property>
+        </properties>
+    </rule>
+
+    <!-- Increase line length limit -->
+    <rule ref="Generic.Files.LineLength">
+        <properties>
+            <property name="lineLimit" value="120"/>
+            <property name="absoluteLineLimit" value="150"/>
+        </properties>
+    </rule>
+</ruleset>

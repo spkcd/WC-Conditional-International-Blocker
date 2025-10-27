@@ -1,0 +1,389 @@
+/**
+ * Frontend Styles for WC Conditional International Blocker
+ *
+ * @package WCIntlBlocker
+ * @since 1.0.0
+ */
+
+/* Base Notice Styles */
+.wc-cib-notice {
+	padding: 15px 20px;
+	margin: 15px 0;
+	border-radius: 4px;
+	font-size: 14px;
+	line-height: 1.6;
+	position: relative;
+}
+
+/* Dismissible Notice */
+.wc-cib-dismissible {
+	padding-right: 45px;
+}
+
+.wc-cib-dismiss {
+	position: absolute;
+	top: 10px;
+	right: 10px;
+	background: transparent;
+	border: none;
+	font-size: 24px;
+	line-height: 1;
+	color: inherit;
+	opacity: 0.6;
+	cursor: pointer;
+	padding: 0;
+	width: 24px;
+	height: 24px;
+	transition: opacity 0.2s ease;
+}
+
+.wc-cib-dismiss:hover {
+	opacity: 1;
+}
+
+/* Product Page Notice */
+.wc-cib-product-notice {
+	background: #fff3cd;
+	border-left: 4px solid #ffc107;
+	color: #856404;
+	margin: 20px 0;
+}
+
+.wc-cib-product-notice::before {
+	content: "⚠️ ";
+	font-size: 16px;
+	margin-right: 5px;
+}
+
+/* Cart Banner */
+.wc-cib-cart-banner {
+	background: #f8d7da;
+	border-left: 4px solid #dc3545;
+	color: #721c24;
+	padding: 20px;
+}
+
+.wc-cib-cart-banner::before {
+	content: "🚫 ";
+	font-size: 18px;
+	margin-right: 8px;
+}
+
+.wc-cib-banner-message {
+	margin-bottom: 15px;
+}
+
+/* Restricted Items List in Cart Banner */
+.wc-cib-restricted-items-list {
+	margin-top: 15px;
+	padding-top: 15px;
+	border-top: 1px solid rgba(114, 28, 36, 0.2);
+}
+
+.wc-cib-restricted-items-list strong {
+	display: block;
+	margin-bottom: 10px;
+	font-size: 15px;
+}
+
+.wc-cib-items {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.wc-cib-item {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+	padding: 10px;
+	background: rgba(255, 255, 255, 0.5);
+	border-radius: 4px;
+	margin-bottom: 10px;
+}
+
+.wc-cib-item-thumbnail {
+	flex-shrink: 0;
+}
+
+.wc-cib-item-thumbnail img {
+	max-width: 60px;
+	height: auto;
+	border-radius: 3px;
+}
+
+.wc-cib-item-details {
+	flex-grow: 1;
+	min-width: 0;
+}
+
+.wc-cib-item-name {
+	display: block;
+	font-weight: 600;
+	color: #721c24;
+	text-decoration: none;
+	margin-bottom: 3px;
+}
+
+.wc-cib-item-name:hover {
+	text-decoration: underline;
+}
+
+.wc-cib-item-quantity {
+	display: block;
+	font-size: 13px;
+	color: rgba(114, 28, 36, 0.7);
+}
+
+.wc-cib-item-actions {
+	flex-shrink: 0;
+}
+
+.wc-cib-remove-button {
+	display: inline-block;
+	padding: 6px 12px;
+	background: #dc3545;
+	color: #fff !important;
+	border: none;
+	border-radius: 3px;
+	font-size: 13px;
+	text-decoration: none !important;
+	cursor: pointer;
+	transition: background 0.2s ease;
+}
+
+.wc-cib-remove-button:hover {
+	background: #c82333;
+}
+
+/* Bulk Remove Button */
+.wc-cib-bulk-remove-wrapper {
+	margin: 20px 0;
+	text-align: right;
+}
+
+.wc-cib-bulk-remove-button {
+	display: inline-block;
+	padding: 10px 20px;
+	background: #dc3545;
+	color: #fff !important;
+	border: none;
+	border-radius: 4px;
+	font-size: 14px;
+	font-weight: 600;
+	text-decoration: none !important;
+	cursor: pointer;
+	transition: background 0.2s ease;
+}
+
+.wc-cib-bulk-remove-button:hover {
+	background: #c82333;
+	transform: translateY(-1px);
+}
+
+/* Checkout Banner */
+.wc-cib-checkout-banner {
+	background: #f8d7da;
+	border-left: 4px solid #dc3545;
+	color: #721c24;
+	font-weight: 500;
+}
+
+/* Mini-Cart Notice */
+.wc-cib-minicart-notice {
+	background: #fff3cd;
+	border: 1px solid #ffc107;
+	color: #856404;
+	padding: 8px 12px;
+	margin: 10px 0;
+	font-size: 12px;
+	text-align: center;
+	border-radius: 3px;
+}
+
+.wc-cib-minicart-fragment {
+	display: block;
+	padding: 8px 12px;
+	margin: 10px 0;
+	font-size: 12px;
+	text-align: center;
+}
+
+/* Contact Link Styling */
+.wc-cib-contact-link,
+.wc-cib-cart-link {
+	color: inherit;
+	text-decoration: underline;
+	font-weight: 600;
+}
+
+.wc-cib-contact-link:hover,
+.wc-cib-cart-link:hover {
+	opacity: 0.8;
+}
+
+/* Restricted Items List (Simple) */
+.wc-cib-restricted-items {
+	margin: 10px 0;
+	padding-left: 25px;
+	list-style: disc;
+}
+
+.wc-cib-restricted-items li {
+	margin: 5px 0;
+}
+
+.wc-cib-item-qty {
+	font-weight: 600;
+	color: #666;
+}
+
+/* WooCommerce Notice Compatibility */
+.woocommerce-error.wc-cib-notice,
+.woocommerce-message.wc-cib-notice,
+.woocommerce-info.wc-cib-notice {
+	padding-left: 3.5em;
+}
+
+/* Block Notice Styles (for WC Blocks) */
+.wp-block-woocommerce-cart .wc-cib-notice,
+.wp-block-woocommerce-checkout .wc-cib-notice {
+	margin-bottom: 20px;
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 768px) {
+	.wc-cib-notice {
+		padding: 12px 15px;
+		font-size: 13px;
+	}
+	
+	.wc-cib-dismissible {
+		padding-right: 35px;
+	}
+	
+	.wc-cib-product-notice::before,
+	.wc-cib-cart-banner::before {
+		display: block;
+		margin-bottom: 5px;
+	}
+	
+	.wc-cib-restricted-items {
+		padding-left: 20px;
+	}
+	
+	.wc-cib-item {
+		flex-wrap: wrap;
+		gap: 10px;
+	}
+	
+	.wc-cib-item-thumbnail img {
+		max-width: 50px;
+	}
+	
+	.wc-cib-item-actions {
+		width: 100%;
+		text-align: right;
+	}
+	
+	.wc-cib-bulk-remove-wrapper {
+		text-align: center;
+	}
+	
+	.wc-cib-bulk-remove-button {
+		width: 100%;
+		display: block;
+	}
+}
+
+/* Tablet Responsive */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+	.wc-cib-item-thumbnail img {
+		max-width: 55px;
+	}
+}
+
+/* Dark Mode Support (if theme supports) */
+@media (prefers-color-scheme: dark) {
+	.wc-cib-product-notice {
+		background: #4a3f00;
+		color: #ffd700;
+	}
+	
+	.wc-cib-cart-banner,
+	.wc-cib-checkout-banner {
+		background: #4a0000;
+		color: #ffcccc;
+	}
+	
+	.wc-cib-minicart-notice {
+		background: #4a3f00;
+		color: #ffd700;
+		border-color: #ffd700;
+	}
+	
+	.wc-cib-item {
+		background: rgba(0, 0, 0, 0.3);
+	}
+	
+	.wc-cib-item-name {
+		color: #ffcccc;
+	}
+}
+
+/* Print Styles */
+@media print {
+	.wc-cib-notice {
+		border: 1px solid #000;
+		background: none !important;
+		color: #000 !important;
+	}
+	
+	.wc-cib-notice::before {
+		content: "[!] ";
+	}
+	
+	.wc-cib-dismiss,
+	.wc-cib-remove-button,
+	.wc-cib-bulk-remove-button {
+		display: none !important;
+	}
+}
+
+/* Accessibility */
+.wc-cib-dismiss:focus,
+.wc-cib-remove-button:focus,
+.wc-cib-bulk-remove-button:focus {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+
+/* RTL Support */
+html[dir="rtl"] .wc-cib-notice {
+	border-left: none;
+	border-right: 4px solid;
+}
+
+html[dir="rtl"] .wc-cib-dismiss {
+	right: auto;
+	left: 10px;
+}
+
+html[dir="rtl"] .wc-cib-bulk-remove-wrapper {
+	text-align: left;
+}
+
+/* Animation for dismissible notices */
+@keyframes fadeOut {
+	from {
+		opacity: 1;
+	}
+	to {
+		opacity: 0;
+		transform: translateY(-10px);
+	}
+}
+
+.wc-cib-notice.hiding {
+	animation: fadeOut 0.3s ease forwards;
+}

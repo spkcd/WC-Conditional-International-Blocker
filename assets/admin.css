@@ -1,0 +1,263 @@
+/**
+ * Admin Styles for WC Conditional International Blocker
+ *
+ * @package WCIntlBlocker
+ * @since 1.0.0
+ */
+
+/* Main Settings Page Container */
+.wc-intl-blocker-settings {
+	max-width: 1200px;
+}
+
+.wc-intl-blocker-settings h1 {
+	margin-bottom: 15px;
+}
+
+.wc-intl-blocker-settings > p.description {
+	margin-bottom: 25px;
+	font-size: 14px;
+	color: #646970;
+}
+
+/* Form Table Styling */
+.wc-intl-blocker-settings .form-table {
+	margin-top: 0;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.wc-intl-blocker-settings .form-table th {
+	padding: 20px 15px;
+	width: 280px;
+	vertical-align: top;
+	font-weight: 600;
+}
+
+.wc-intl-blocker-settings .form-table td {
+	padding: 20px 15px;
+	line-height: 1.6;
+}
+
+/* Section Titles */
+.wc-intl-blocker-settings h2 {
+	margin: 30px 0 15px;
+	padding: 0;
+	font-size: 18px;
+	font-weight: 600;
+	color: #1d2327;
+	border-bottom: none;
+}
+
+.wc-intl-blocker-settings h2:first-of-type {
+	margin-top: 0;
+}
+
+/* Section Descriptions */
+.wc-intl-blocker-settings .form-table + p {
+	margin-top: -10px;
+	margin-bottom: 20px;
+	color: #646970;
+	font-size: 13px;
+}
+
+/* Input Fields */
+.wc-intl-blocker-settings input[type="text"],
+.wc-intl-blocker-settings textarea {
+	width: 100%;
+	max-width: 600px;
+}
+
+.wc-intl-blocker-settings textarea {
+	min-height: 80px;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+/* Checkbox Styling */
+.wc-intl-blocker-settings input[type="checkbox"] {
+	margin: 0 8px 0 0;
+	vertical-align: middle;
+}
+
+/* Radio Buttons */
+.wc-intl-blocker-settings fieldset label {
+	display: inline-block;
+	margin-bottom: 10px;
+	font-weight: normal;
+}
+
+.wc-intl-blocker-settings fieldset label:last-child {
+	margin-bottom: 0;
+}
+
+.wc-intl-blocker-settings input[type="radio"] {
+	margin: 0 6px 0 0;
+	vertical-align: middle;
+}
+
+/* Multiselect Enhanced */
+.wc-intl-blocker-settings .wc-enhanced-select {
+	min-width: 400px;
+	max-width: 600px;
+}
+
+.wc-intl-blocker-settings .select2-container {
+	min-width: 400px !important;
+	max-width: 600px !important;
+}
+
+/* Tag Input for Categories */
+.wc-intl-blocker-tag-input {
+	padding: 8px 12px;
+	font-size: 14px;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	transition: border-color 0.15s ease-in-out;
+}
+
+.wc-intl-blocker-tag-input:focus {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+	outline: 2px solid transparent;
+}
+
+.wc-intl-blocker-tag-input::placeholder {
+	color: #999;
+	font-style: italic;
+}
+
+/* Resolved Terms Display */
+.wc-intl-blocker-resolved-terms {
+	margin-top: 10px !important;
+	padding: 10px 12px;
+	background: #f0f6fc;
+	border: 1px solid #0071a1;
+	border-radius: 4px;
+	color: #0071a1;
+	font-size: 13px;
+}
+
+.wc-intl-blocker-resolved-terms strong {
+	font-weight: 600;
+}
+
+/* Description Text */
+.wc-intl-blocker-settings .description {
+	display: block;
+	margin-top: 8px;
+	font-size: 13px;
+	color: #646970;
+	font-style: normal;
+	line-height: 1.5;
+}
+
+/* Reset Form */
+.wc-intl-blocker-reset-form {
+	margin-top: 25px;
+	padding-top: 20px;
+	border-top: 1px solid #c3c4c7;
+}
+
+#wc-intl-blocker-reset-btn {
+	color: #d63638;
+	border-color: #d63638;
+}
+
+#wc-intl-blocker-reset-btn:hover,
+#wc-intl-blocker-reset-btn:focus {
+	color: #fff;
+	background: #d63638;
+	border-color: #d63638;
+}
+
+/* Settings Saved/Error Messages */
+.wc-intl-blocker-settings .notice {
+	margin: 15px 0 20px;
+	max-width: 100%;
+}
+
+.wc-intl-blocker-settings .updated,
+.wc-intl-blocker-settings .error {
+	padding: 12px 15px;
+}
+
+/* Help Text Boxes */
+.wc-cib-help-text {
+	background: #f6f7f7;
+	border-left: 4px solid #72aee6;
+	padding: 12px 15px;
+	margin: 15px 0;
+	font-size: 13px;
+	line-height: 1.6;
+}
+
+.wc-cib-help-text strong {
+	display: block;
+	margin-bottom: 5px;
+	font-weight: 600;
+}
+
+/* Warning Notice */
+.wc-cib-warning {
+	background: #fcf9e8;
+	border-left: 4px solid #dba617;
+	padding: 12px 15px;
+	margin: 15px 0;
+	font-size: 13px;
+}
+
+/* Success Notice */
+.wc-cib-success {
+	background: #edfaef;
+	border-left: 4px solid #00a32a;
+	padding: 12px 15px;
+	margin: 15px 0;
+	font-size: 13px;
+}
+
+/* Submit Button Spacing */
+.wc-intl-blocker-settings .submit {
+	margin-top: 0;
+	padding-top: 0;
+	padding-left: 0;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 782px) {
+	.wc-intl-blocker-settings .form-table th,
+	.wc-intl-blocker-settings .form-table td {
+		display: block;
+		width: 100%;
+		padding: 15px;
+	}
+	
+	.wc-intl-blocker-settings .form-table th {
+		padding-bottom: 5px;
+	}
+	
+	.wc-intl-blocker-settings .wc-enhanced-select,
+	.wc-intl-blocker-settings .select2-container {
+		min-width: 100% !important;
+		max-width: 100% !important;
+	}
+	
+	.wc-intl-blocker-settings input[type="text"],
+	.wc-intl-blocker-settings textarea {
+		max-width: 100%;
+	}
+}
+
+/* Dark Mode Support (WordPress 5.7+) */
+@media (prefers-color-scheme: dark) {
+	.wc-intl-blocker-settings .form-table {
+		background: #1d2327;
+		border-color: #3c434a;
+	}
+	
+	.wc-intl-blocker-resolved-terms {
+		background: #1e2a3a;
+		border-color: #3582c4;
+		color: #72aee6;
+	}
+}
